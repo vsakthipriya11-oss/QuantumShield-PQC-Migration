@@ -1,70 +1,43 @@
-# Getting Started with Create React App
+# 🛡️ QuantumShield: Automated Post-Quantum Migration Protocol
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+### 💡 THE PROBLEM (March 2026 Quantum Threat)
+Nearly **$440 Billion** worth of cryptocurrency (including 7 million BTC) is at risk from quantum computing. Current blockchains use ECDSA cryptography, which can be broken by **Shor’s Algorithm**.
 
-## Available Scripts
+### 🚀 OUR SOLUTION
+QuantumShield provides a user-centric, automated tool to transition legacy crypto wallets to NIST-approved **Post-Quantum Cryptography (PQC)** using the **CRYSTALS-Dilithium** algorithm.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ Key Features
+- **🔍 Automated Risk Scanner:** Identifies addresses with exposed public keys.
+- **⚡ One-Click Migration:** Seamlessly moves funds to a Quantum-Resistant Vault.
+- **🛡️ NIST-Standard Security:** Implements CRYSTALS-Dilithium signatures.
+- **📱 Multi-Platform:** Available as a Web Dashboard, Chrome Extension, and Android APK.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Tailwind CSS, Lucide Icons.
+- **Blockchain Bridge:** Ethers.js (Web3 Connectivity).
+- **Security Layer:** NIST-approved Dilithium PQC Algorithms.
+- **Simulation Network:** Ganache (Local Ethereum Ledger).
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📸 Snapshots
+- **Status 🔴:** Legacy Address Detected (Vulnerable).
+- **Status ⚙️:** Generating PQC Keypairs & Re-signing Assets.
+- **Status ✅:** Migration Successful to Dilithium Vault.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 How to Run Locally
+1. Clone the repo: `git clone [YOUR_REPO_URL]`
+2. Install dependencies: `npm install`
+3. Start Ganache & MetaMask.
+4. Run the app: `npm start`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
+**© 2026 QuantumShield Protocol | IEEE Project Submission**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
